@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Kausar Toy &amp; Home Bazaar — Kausar Colony, Bahawalpur</title>
+<meta name="claude:search" content="Online storefront for Kausar Toy &amp; Home Bazaar, a toy, kids’ accessories and home decoration shop in Kausar Colony, Bahawalpur. Browse a filterable catalog, view product pages, fill a cart and send the order on WhatsApp or reserve it for pickup. Warm linen and forest-green look; also known as a local shop catalog.">
+<meta name="description" content="Toys, kids’ accessories and tools, and home decoration in Kausar Colony, Bahawalpur. Order via WhatsApp or pick up in store.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:wght@600;700&family=Recursive:wght@400;500;600&family=Spline+Sans+Mono:wght@500&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=block" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="strip"><div class="wrap">
+  <span><span class="material-symbols-outlined" aria-hidden="true">location_on</span>Kausar Colony, Bahawalpur · Plus Code: <b class="mono">CM24+6G4</b></span>
+  <span class="sr2">
+    <span class="hr"><span class="material-symbols-outlined" aria-hidden="true">schedule</span>Sat–Thu: 10:30 AM – 11:30 PM · Fri: 11:30 AM – 11:30 PM</span>
+    <a href="tel:+923006859893" class="mono"><span class="material-symbols-outlined" aria-hidden="true">call</span>+92 300 6859893</a>
+  </span>
+</div></div>
+
+<header><div class="wrap bar">
+  <a class="brand" href="#home">
+    <span class="logo"><span class="material-symbols-outlined" aria-hidden="true">storefront</span></span>
+    <span><b>Kausar Toy &amp; Home Bazaar</b><small>Kausar Colony, Bahawalpur</small></span>
+  </a>
+  <div class="search">
+    <label class="sr" for="q">Search catalog</label>
+    <span class="material-symbols-outlined" aria-hidden="true">search</span>
+    <input id="q" type="search" placeholder="Search toys, kids tools, home decor..." autocomplete="off">
+  </div>
+  <nav aria-label="Primary">
+    <a class="nl" href="#home" data-s="catalog">Catalog</a>
+    <a class="nl" href="#home" data-s="reviews">Reviews (4.4★)</a>
+    <a class="nl" href="#visit">Visit Shop</a>
+    <button class="btn p" id="cartbtn" data-act="cart" type="button"><span class="material-symbols-outlined" aria-hidden="true">shopping_bag</span>Cart <span class="bdg" id="cnt" role="status" hidden>0</span></button>
+  </nav>
+</div></header>
+
+<main id="view"></main>
+
+<div class="ft"><div class="wrap">
+  <p>Kausar Toy &amp; Home Bazaar · Kausar Colony, Bahawalpur (Plus Code: <span class="mono">CM24+6G4</span>)</p>
+  <p>No in-store photography permitted · Browse &amp; order online anytime</p>
+  <p class="fl"><a href="#home" data-s="catalog">Catalog</a><a href="#home" data-s="reviews">Reviews</a><a href="#visit">Visit Shop</a></p>
+</div></div>
+
+<div class="bd" id="bd" data-act="close"></div>
+<aside class="dr" id="dr" role="dialog" aria-modal="true" aria-labelledby="dt" inert>
+  <div class="dh">
+    <div><h2 id="dt">Your Cart</h2><small>Pickup in Kausar Colony or WhatsApp delivery</small></div>
+    <button class="ib" id="dx" data-act="close" type="button" aria-label="Close cart"><span class="material-symbols-outlined" aria-hidden="true">close</span></button>
+  </div>
+  <div class="di" id="items"></div>
+  <div class="df">
+    <div class="row2"><span>Estimated Total</span><b class="price" id="tot">Rs. 0</b></div>
+    <a class="btn p lg full" id="dwa" target="_blank" rel="noopener" href="https://wa.me/923006859893"><span class="material-symbols-outlined" aria-hidden="true">chat</span>Order via WhatsApp (+92 300 6859893)</a>
+    <a class="btn lg full" id="dco" href="#checkout" data-act="close">Go to Checkout</a>
+  </div>
+</aside>
+<script src="app.js"></script>
+</body>
+</html>
